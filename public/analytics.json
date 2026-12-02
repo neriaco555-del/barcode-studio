@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-01T02:17:11.343Z",
+  "generatedAt": "2026-12-02T16:51:14.913Z",
   "totals": {
     "installs": 2,
-    "opens": 13,
+    "opens": 14,
     "qrDownloads": 7,
     "barcodeDownloads": 0,
-    "scans": 5,
+    "scans": 7,
     "updateDownloads": 0,
     "siteDownloadClicks": 9,
     "siteVisits": 27,
-    "actions": 63,
+    "actions": 66,
     "uniqueInstalls": 2
   },
-  "activeToday": 0,
+  "activeToday": 1,
   "active7d": 1,
   "byDay": [
     {
@@ -124,6 +124,17 @@
       "updateDownloads": 0,
       "siteDownloads": 0,
       "actions": 1
+    },
+    {
+      "date": "2026-12-02",
+      "opens": 1,
+      "users": 1,
+      "qrDownloads": 0,
+      "barcodeDownloads": 0,
+      "scans": 2,
+      "updateDownloads": 0,
+      "siteDownloads": 0,
+      "actions": 3
     }
   ],
   "byHourToday": [
@@ -145,7 +156,7 @@
     0,
     0,
     0,
-    0,
+    1,
     0,
     0,
     0,
@@ -154,13 +165,34 @@
   ],
   "byAction": {
     "app_install": 2,
-    "app_open": 13,
+    "app_open": 14,
     "site_visit": 27,
     "apk_download_click": 9,
     "qr_download": 7,
-    "scan_success": 5
+    "scan_success": 7
   },
   "recent": [
+    {
+      "time": 1796227215,
+      "event": "scan_success",
+      "extra": {
+        "format": "QR Code"
+      }
+    },
+    {
+      "time": 1796227210,
+      "event": "scan_success",
+      "extra": {
+        "format": "QR Code"
+      }
+    },
+    {
+      "time": 1796227201,
+      "event": "app_open",
+      "extra": {
+        "version": "1.1.2"
+      }
+    },
     {
       "time": 1796058673,
       "event": "app_open",
