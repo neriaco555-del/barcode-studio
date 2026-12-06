@@ -1,5 +1,5 @@
 {
-  "lastEventTime": 1796227215,
+  "lastEventTime": 1796504580,
   "processedIds": [
     "bAnDP7crArfw",
     "JafdtwKTCW96",
@@ -66,7 +66,10 @@
     "yvhVCDbq4r5u",
     "kk5Bw9pkmIQi",
     "NeZ9pMq9s4su",
-    "WMTvngCIYGI6"
+    "WMTvngCIYGI6",
+    "xEObLaCoqAzK",
+    "GJohESttA4Ql",
+    "NJSNHbo5OaFX"
   ],
   "installs": [
     "4e407dfa4481",
@@ -102,18 +105,21 @@
     ],
     "2026-12-02": [
       "4e407dfa4481"
+    ],
+    "2026-12-05": [
+      "4e407dfa4481"
     ]
   },
   "totals": {
     "installs": 2,
-    "opens": 14,
-    "qrDownloads": 7,
+    "opens": 15,
+    "qrDownloads": 8,
     "barcodeDownloads": 0,
-    "scans": 7,
+    "scans": 8,
     "updateDownloads": 0,
     "siteDownloadClicks": 9,
     "siteVisits": 27,
-    "actions": 66
+    "actions": 69
   },
   "byDay": {
     "2026-11-12": {
@@ -233,6 +239,17 @@
       "qrDownloads": 0,
       "barcodeDownloads": 0,
       "scans": 2,
+      "updateDownloads": 0,
+      "siteDownloads": 0,
+      "actions": 3
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "opens": 1,
+      "users": 1,
+      "qrDownloads": 1,
+      "barcodeDownloads": 0,
+      "scans": 1,
       "updateDownloads": 0,
       "siteDownloads": 0,
       "actions": 3
@@ -524,17 +541,64 @@
       0,
       0,
       0
+    ],
+    "2026-12-05": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
     ]
   },
   "byAction": {
     "app_install": 2,
-    "app_open": 14,
+    "app_open": 15,
     "site_visit": 27,
     "apk_download_click": 9,
-    "qr_download": 7,
-    "scan_success": 7
+    "qr_download": 8,
+    "scan_success": 8
   },
   "recent": [
+    {
+      "time": 1796504580,
+      "event": "scan_success",
+      "extra": {
+        "format": "QR Code"
+      }
+    },
+    {
+      "time": 1796504571,
+      "event": "qr_download",
+      "extra": {
+        "ext": "png"
+      }
+    },
+    {
+      "time": 1796504535,
+      "event": "app_open",
+      "extra": {
+        "version": "1.1.2"
+      }
+    },
     {
       "time": 1796227215,
       "event": "scan_success",
