@@ -1,5 +1,5 @@
 {
-  "lastEventTime": 1797094305,
+  "lastEventTime": 1797255186,
   "processedIds": [
     "bAnDP7crArfw",
     "JafdtwKTCW96",
@@ -70,7 +70,8 @@
     "xEObLaCoqAzK",
     "GJohESttA4Ql",
     "NJSNHbo5OaFX",
-    "CEVGr9ewzykF"
+    "CEVGr9ewzykF",
+    "nfzd5u3k3rJI"
   ],
   "installs": [
     "4e407dfa4481",
@@ -112,18 +113,21 @@
     ],
     "2026-12-12": [
       "4e407dfa4481"
+    ],
+    "2026-12-14": [
+      "4e407dfa4481"
     ]
   },
   "totals": {
     "installs": 2,
-    "opens": 16,
+    "opens": 17,
     "qrDownloads": 8,
     "barcodeDownloads": 0,
     "scans": 8,
     "updateDownloads": 0,
     "siteDownloadClicks": 9,
     "siteVisits": 27,
-    "actions": 70
+    "actions": 71
   },
   "byDay": {
     "2026-11-12": {
@@ -260,6 +264,17 @@
     },
     "2026-12-12": {
       "date": "2026-12-12",
+      "opens": 1,
+      "users": 1,
+      "qrDownloads": 0,
+      "barcodeDownloads": 0,
+      "scans": 0,
+      "updateDownloads": 0,
+      "siteDownloads": 0,
+      "actions": 1
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
       "opens": 1,
       "users": 1,
       "qrDownloads": 0,
@@ -608,17 +623,50 @@
       0,
       0,
       0
+    ],
+    "2026-12-14": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
     ]
   },
   "byAction": {
     "app_install": 2,
-    "app_open": 16,
+    "app_open": 17,
     "site_visit": 27,
     "apk_download_click": 9,
     "qr_download": 8,
     "scan_success": 8
   },
   "recent": [
+    {
+      "time": 1797255188,
+      "event": "app_open",
+      "extra": {
+        "version": "1.1.2"
+      }
+    },
     {
       "time": 1797094300,
       "event": "app_open",
